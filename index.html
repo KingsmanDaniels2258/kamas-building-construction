@@ -1,18 +1,20 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>KAMAS Building and Construction Agency</title>
-<meta name="description" content="KAMAS Building and Construction Agency delivers professional building, construction, renovation and property development services across Ghana.">
+<meta name="description" content="KAMAS Building and Construction Agency provides building, construction, renovation and property development services across Ghana.">
 
 <style>
 :root {
   --gold: #c9a227;
   --black: #101010;
-  --dark: #181818;
+  --dark: #191919;
   --white: #ffffff;
-  --grey: #b9b9b9;
+  --grey: #bbbbbb;
 }
 
 * {
@@ -33,12 +35,12 @@ header {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(12,12,12,.97);
-  border-bottom: 1px solid rgba(201,162,39,.4);
+  background: rgba(10,10,10,.97);
+  border-bottom: 1px solid rgba(201,162,39,.5);
 }
 
 .navbar {
-  max-width: 1200px;
+  max-width: 1250px;
   margin: auto;
   padding: 17px 5%;
   display: flex;
@@ -50,22 +52,22 @@ header {
 
 .logo {
   color: var(--gold);
-  font-size: 25px;
+  font-size: 27px;
   font-weight: bold;
-  letter-spacing: 2px;
+  letter-spacing: 3px;
 }
 
 .logo span {
   display: block;
-  font-size: 9px;
   color: white;
-  letter-spacing: 3px;
+  font-size: 9px;
+  letter-spacing: 2px;
 }
 
 nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 18px;
+  gap: 17px;
 }
 
 nav a {
@@ -90,18 +92,18 @@ nav a:hover {
 }
 
 .hero-content {
-  max-width: 720px;
+  max-width: 750px;
 }
 
 .tag {
   color: var(--gold);
-  letter-spacing: 4px;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: bold;
+  letter-spacing: 4px;
 }
 
 .hero h1 {
-  font-size: clamp(38px,6vw,68px);
+  font-size: clamp(38px,6vw,70px);
   line-height: 1.15;
   margin: 20px 0;
 }
@@ -112,7 +114,7 @@ nav a:hover {
 
 .hero p {
   color: #ddd;
-  max-width: 550px;
+  max-width: 570px;
   margin-bottom: 30px;
 }
 
@@ -120,7 +122,7 @@ nav a:hover {
   display: inline-block;
   background: var(--gold);
   color: #111;
-  padding: 13px 25px;
+  padding: 13px 26px;
   text-decoration: none;
   font-weight: bold;
   border-radius: 3px;
@@ -147,14 +149,14 @@ section {
 }
 
 .section-title h2 {
-  font-size: 34px;
+  font-size: 35px;
   margin-top: 10px;
 }
 
 .section-title p {
   color: var(--grey);
-  max-width: 650px;
-  margin: 10px auto;
+  max-width: 680px;
+  margin: 12px auto;
 }
 
 .about {
@@ -162,30 +164,41 @@ section {
 }
 
 .about-content {
-  max-width: 1100px;
+  max-width: 1000px;
   margin: auto;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 45px;
-  align-items: center;
-}
-
-.about-image {
-  width: 100%;
-  height: 350px;
-  object-fit: cover;
-  border: 2px solid var(--gold);
 }
 
 .about-text h3 {
   color: var(--gold);
-  font-size: 25px;
-  margin-bottom: 15px;
+  font-size: 26px;
+  margin-bottom: 18px;
 }
 
 .about-text p {
   color: #ccc;
-  margin-bottom: 15px;
+  margin-bottom: 17px;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.mission-card {
+  padding: 25px;
+  background: #222;
+  border-left: 3px solid var(--gold);
+}
+
+.mission-card h3 {
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.mission-card p {
+  color: #ccc;
 }
 
 .services-grid {
@@ -204,10 +217,10 @@ section {
 }
 
 .service-card:hover {
-  transform: translateY(-7px);
+  transform: translateY(-6px);
 }
 
-.service-card .number {
+.number {
   color: var(--gold);
   font-size: 28px;
   font-weight: bold;
@@ -226,35 +239,23 @@ section {
   background: #171717;
 }
 
-
-.gallery-item {
-  background: #222;
-  overflow: hidden;
-  border: 1px solid #333;
-}
-
-.gallery-item img {
-  width: 100%;
-  height: 230px;
-  display: block;
-  object-fit: cover;
-  transition: .4s;
-}
-
-.gallery-item:hover img {
-  transform: scale(1.05);
-}
-
-.gallery-item p {
-  padding: 12px;
-  color: var(--gold);
-  font-size: 13px;
-}
-
-.video-box {
-  max-width: 900px;
-  margin: 40px auto 0;
+.gallery-placeholder {
+  max-width: 1000px;
+  margin: auto;
+  padding: 65px 25px;
   text-align: center;
+  border: 1px dashed var(--gold);
+  background: #202020;
+}
+
+.gallery-placeholder h3 {
+  color: var(--gold);
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.gallery-placeholder p {
+  color: #ccc;
 }
 
 .projects-grid {
@@ -267,7 +268,7 @@ section {
 
 .project-card {
   background: var(--dark);
-  padding: 25px;
+  padding: 28px;
   border-left: 3px solid var(--gold);
 }
 
@@ -289,7 +290,7 @@ section {
   margin: auto;
   display: grid;
   grid-template-columns: repeat(2,1fr);
-  gap: 25px;
+  gap: 22px;
 }
 
 .why-item {
@@ -339,15 +340,19 @@ section {
 
 .contact-details {
   margin: 30px 0;
-  padding: 25px;
+  padding: 28px;
   background: #222;
   border: 1px solid #444;
+}
+
+.contact-details strong {
+  color: var(--gold);
 }
 
 footer {
   background: #090909;
   text-align: center;
-  padding: 30px 15px;
+  padding: 35px 15px;
   border-top: 1px solid var(--gold);
 }
 
@@ -362,13 +367,9 @@ footer p {
   margin-top: 8px;
 }
 
-@media(max-width:800px) {
-  .about-content,
-  .services-grid,
-  .gallery-grid,
-  .projects-grid,
-  .why-grid {
-    grid-template-columns: 1fr 1fr;
+@media(max-width:850px) {
+  .services-grid {
+    grid-template-columns: repeat(2,1fr);
   }
 
   nav {
@@ -376,12 +377,11 @@ footer p {
   }
 }
 
-@media(max-width:550px) {
-  .about-content,
+@media(max-width:600px) {
   .services-grid,
-  .gallery-grid,
   .projects-grid,
-  .why-grid {
+  .why-grid,
+  .mission-grid {
     grid-template-columns: 1fr;
   }
 
@@ -394,7 +394,11 @@ footer p {
   }
 
   .section-title h2 {
-    font-size: 28px;
+    font-size: 29px;
+  }
+
+  .logo {
+    font-size: 24px;
   }
 }
 </style>
@@ -424,12 +428,16 @@ footer p {
 <section class="hero" id="home">
   <div class="hero-content">
     <div class="tag">WELCOME TO KAMAS</div>
-    <h1>Building Today,<br><span>Creating Tomorrow.</span></h1>
+
+    <h1>Building Today,<br>
+    <span>Creating Tomorrow.</span></h1>
+
     <p>
-      Bringing ideas to life through professional building,
-      construction and development solutions. We are committed
-      to quality, reliability and lasting results.
+      Bringing ideas to life through building, construction
+      and development solutions. We are committed to quality,
+      reliability and lasting results.
     </p>
+
     <a href="#contact" class="btn">DISCUSS YOUR PROJECT</a>
   </div>
 </section>
@@ -441,26 +449,44 @@ footer p {
   </div>
 
   <div class="about-content">
-    <img class="about-image"
-    src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85"
-    alt="Modern building architecture">
-
     <div class="about-text">
       <h3>Building With Purpose. Creating With Excellence.</h3>
+
       <p>
         KAMAS Building and Construction Agency is committed
         to delivering dependable building and construction
         solutions that bring our clients' visions to life.
       </p>
+
       <p>
         Our focus is on quality workmanship, professional
         project delivery and building relationships based
         on trust and reliability.
       </p>
+
       <p>
         We aim to contribute to the development of quality
         buildings and properties across Ghana.
       </p>
+
+      <div class="mission-grid">
+        <div class="mission-card">
+          <h3>Our Mission</h3>
+          <p>
+            To provide dependable construction solutions
+            while maintaining a strong commitment to quality
+            and client satisfaction.
+          </p>
+        </div>
+
+        <div class="mission-card">
+          <h3>Our Vision</h3>
+          <p>
+            To grow into a respected building and construction
+            agency known for quality, integrity and excellence.
+          </p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -473,41 +499,43 @@ footer p {
   </div>
 
   <div class="services-grid">
+
     <div class="service-card">
       <div class="number">01</div>
       <h3>Building Construction</h3>
-      <p>Professional building construction for residential and commercial projects.</p>
+      <p>Building construction solutions for residential and commercial projects.</p>
     </div>
 
     <div class="service-card">
       <div class="number">02</div>
       <h3>Renovation & Finishing</h3>
-      <p>Improving, renovating and finishing buildings with attention to detail.</p>
+      <p>Renovating, improving and finishing buildings with attention to detail.</p>
     </div>
 
     <div class="service-card">
       <div class="number">03</div>
       <h3>Project Management</h3>
-      <p>Supporting the coordination and management of construction projects.</p>
+      <p>Construction project coordination and management support.</p>
     </div>
 
     <div class="service-card">
       <div class="number">04</div>
       <h3>Property Development</h3>
-      <p>Exploring property development opportunities from concept to completion.</p>
+      <p>Property development opportunities and solutions.</p>
     </div>
 
     <div class="service-card">
       <div class="number">05</div>
       <h3>Building Maintenance</h3>
-      <p>Maintenance and improvement solutions to help keep properties in good condition.</p>
+      <p>Maintenance and improvement solutions for buildings and properties.</p>
     </div>
 
     <div class="service-card">
       <div class="number">06</div>
       <h3>Construction Consultancy</h3>
-      <p>Project guidance and construction support based on client requirements.</p>
+      <p>Construction guidance and project support based on client requirements.</p>
     </div>
+
   </div>
 </section>
 
@@ -515,68 +543,28 @@ footer p {
   <div class="section-title">
     <small>OUR WORK IN PICTURES</small>
     <h2>Project Gallery</h2>
-    <p>A closer look at construction work and project activities by KAMAS.</p>
+    <p>A closer look at our construction work and project activities.</p>
   </div>
 
-  <div class="gallery-grid">
-    <div class="gallery-item">
-      <img src="images/project-1.jpg" alt="KAMAS construction project 1">
-      <p>Construction Project 01</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/project-2.jpg" alt="KAMAS construction project 2">
-      <p>Construction Project 02</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/project-3.jpg" alt="KAMAS construction project 3">
-      <p>Construction Project 03</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/project-4.jpg" alt="KAMAS construction project 4">
-      <p>Construction Project 04</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/project-5.jpg" alt="KAMAS construction project 5">
-      <p>Construction Project 05</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/project-6.jpg" alt="KAMAS construction project 6">
-      <p>Construction Project 06</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/project-7.jpg" alt="KAMAS construction project 7">
-      <p>Construction Project 07</p>
-    </div>
-
-    <div class="gallery-item">
-      <img src="images/project-8.jpg" alt="KAMAS construction project 8">
-      <p>Construction Project 08</p>
-    </div>
-  </div>
-
-  <div class="video-box">
-    <h3 style="color:#c9a227;margin-bottom:15px;">Construction in Action</h3>
-    <video controls>
-      <source src="images/project-video.mp4" type="video/mp4">
-      Your browser does not support video playback.
-    </video>
+  <div class="gallery-placeholder">
+    <h3>KAMAS Project Gallery</h3>
+    <p>
+      Our construction photographs and project videos
+      will be showcased here.
+    </p>
+    <p>Real projects. Real work. Quality construction.</p>
   </div>
 </section>
 
 <section id="projects">
   <div class="section-title">
-    <small>OUR EXPERIENCE</small>
+    <small>OUR EXPERTISE</small>
     <h2>Projects & Expertise</h2>
     <p>Our commitment is to turn construction ideas into quality results.</p>
   </div>
 
   <div class="projects-grid">
+
     <div class="project-card">
       <h3>Residential Construction</h3>
       <p>Building and improving residential spaces with care and attention to quality.</p>
@@ -589,13 +577,14 @@ footer p {
 
     <div class="project-card">
       <h3>Construction Development</h3>
-      <p>Supporting construction projects through organized and professional work.</p>
+      <p>Supporting construction projects through organised and professional work.</p>
     </div>
 
     <div class="project-card">
-      <h3>Future Development</h3>
+      <h3>Property Development</h3>
       <p>Working towards broader opportunities in property and real estate development.</p>
     </div>
+
   </div>
 </section>
 
@@ -606,6 +595,7 @@ footer p {
   </div>
 
   <div class="why-grid">
+
     <div class="why-item">
       <h3>Quality Commitment</h3>
       <p>We value good workmanship and attention to detail.</p>
@@ -625,14 +615,16 @@ footer p {
       <h3>Lasting Results</h3>
       <p>Our goal is to create buildings and spaces that serve people well.</p>
     </div>
+
   </div>
 </section>
 
 <section class="coverage">
   <h2>Serving Clients Across Ghana</h2>
+
   <p>
     KAMAS Building and Construction Agency is positioned
-    to serve construction and building project needs
+    to serve building and construction project needs
     across Ghana.
   </p>
 </section>
@@ -646,10 +638,10 @@ footer p {
 
   <div class="contact-content">
     <div class="contact-details">
-      <p><strong style="color:#c9a227;">Business:</strong> KAMAS Building and Construction Agency</p>
-      <p><strong style="color:#c9a227;">Coverage:</strong> Across Ghana</p>
-      <p><strong style="color:#c9a227;">Phone:</strong> Contact details coming soon</p>
-      <p><strong style="color:#c9a227;">Email:</strong> Email address coming soon</p>
+      <p><strong>Business:</strong> KAMAS Building and Construction Agency</p>
+      <p><strong>Coverage:</strong> Across Ghana</p>
+      <p><strong>Phone:</strong> Contact details coming soon</p>
+      <p><strong>Email:</strong> Email address coming soon</p>
     </div>
 
     <p>Contact us to discuss your next building or construction project.</p>
@@ -664,4 +656,3 @@ footer p {
 
 </body>
 </html>
-
