@@ -542,18 +542,186 @@ footer p {
 <section class="gallery" id="gallery">
   <div class="section-title">
     <small>OUR WORK IN PICTURES</small>
-    <h2>Project Gallery</h2>
-    <p>A closer look at our construction work and project activities.</p>
+    <h2>Our Project Gallery</h2>
+    <p>A closer look at KAMAS construction work and project activities.</p>
   </div>
 
-  <div class="gallery-placeholder">
-    <h3>KAMAS Project Gallery</h3>
-    <p>
-      Our construction photographs and project videos
-      will be showcased here.
-    </p>
-    <p>Real projects. Real work. Quality construction.</p>
+  <style>
+    #gallery .kamas-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 30px;
+    }
+
+    #gallery .kamas-gallery-grid img,
+    #gallery .kamas-gallery-grid video {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+      border-radius: 12px;
+      background: #171717;
+      border: 1px solid #b88a35;
+    }
+
+    #gallery .kamas-gallery-grid img {
+      cursor: pointer;
+      transition: transform .25s ease;
+    }
+
+    #gallery .kamas-gallery-grid img:hover {
+      transform: scale(1.025);
+    }
+
+    #gallery .gallery-category {
+      color: #d5aa55;
+      margin-top: 35px;
+      font-size: 20px;
+    }
+
+    #gallery .gallery-item {
+      min-width: 0;
+    }
+
+    #gallery .gallery-item p {
+      margin: 8px 0 0;
+      font-size: 13px;
+      color: #ccc;
+    }
+
+    #gallery .photo-viewer {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(0,0,0,.94);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    #gallery .photo-viewer img {
+      max-width: 95%;
+      max-height: 85vh;
+      object-fit: contain;
+    }
+
+    #gallery .photo-viewer button {
+      position: absolute;
+      top: 20px;
+      right: 25px;
+      background: #c99a42;
+      color: #111;
+      border: 0;
+      border-radius: 50%;
+      width: 42px;
+      height: 42px;
+      font-size: 25px;
+      cursor: pointer;
+    }
+  </style>
+
+  <h3 class="gallery-category">Construction Photographs</h3>
+
+  <div class="kamas-gallery-grid">
+
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0017.jpg" alt="KAMAS construction project 1" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0014.jpg" alt="KAMAS construction project 2" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0013.jpg" alt="KAMAS construction project 3" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0012.jpg" alt="KAMAS construction project 4" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0011.jpg" alt="KAMAS construction project 5" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0010.jpg" alt="KAMAS construction project 6" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0009.jpg" alt="KAMAS construction project 7" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0008.jpg" alt="KAMAS construction project 8" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0007.jpg" alt="KAMAS construction project 9" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0006.jpg" alt="KAMAS construction project 10" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0005.jpg" alt="KAMAS construction project 11" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0004.jpg" alt="KAMAS construction project 12" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0003.jpg" alt="KAMAS construction project 13" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261012-WA0004.jpg" alt="KAMAS construction project 14" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20270101-WA0063~2.jpg" alt="KAMAS construction project 15" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20270101-WA0060~2.jpg" alt="KAMAS construction project 16" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20270101-WA0059~2.jpg" alt="KAMAS construction project 17" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20270101-WA0058~2.jpg" alt="KAMAS construction project 18" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20270101-WA0012~2.jpg" alt="KAMAS construction project 19" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20270101-WA0011~2.jpg" alt="KAMAS construction project 20" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20270101-WA0005~2.jpg" alt="KAMAS construction project 21" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20270101-WA0004~2.jpg" alt="KAMAS construction project 22" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20270101-WA0003.jpg" alt="KAMAS construction project 23" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20270101-WA0002.jpg" alt="KAMAS construction project 24" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20270101-WA0001.jpg" alt="KAMAS construction project 25" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20270101-WA0000.jpg" alt="KAMAS construction project 26" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0021.jpg" alt="KAMAS construction project 27" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0020.jpg" alt="KAMAS construction project 28" loading="lazy"></div>
+    <div class="gallery-item"><img src="gallery/IMG-20261230-WA0019.jpg" alt="KAMAS construction project 29" loading="lazy"></div>
+
   </div>
+
+  <h3 class="gallery-category">Construction Videos</h3>
+
+  <div class="kamas-gallery-grid">
+
+    <div class="gallery-item">
+      <video controls preload="metadata">
+        <source src="gallery/VID-20270101-WA0014.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+      <p>Construction Project Video 1</p>
+    </div>
+
+    <div class="gallery-item">
+      <video controls preload="metadata">
+        <source src="gallery/VID-20261230-WA0023.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+      <p>Construction Project Video 2</p>
+    </div>
+
+    <div class="gallery-item">
+      <video controls preload="metadata">
+        <source src="gallery/VID-20261230-WA0022.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+      <p>Construction Project Video 3</p>
+    </div>
+
+    <div class="gallery-item">
+      <video controls preload="metadata">
+        <source src="gallery/VID-20261230-WA0015(1).mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+      <p>Construction Project Video 4</p>
+    </div>
+
+  </div>
+
+  <div class="photo-viewer" id="kamasPhotoViewer">
+    <button type="button" aria-label="Close image" onclick="this.parentElement.style.display='none'">&times;</button>
+    <img src="" alt="Enlarged KAMAS project photograph">
+  </div>
+
+  <script>
+    (function () {
+      const gallery = document.getElementById('gallery');
+      const viewer = document.getElementById('kamasPhotoViewer');
+      const viewerImage = viewer.querySelector('img');
+
+      gallery.querySelectorAll('.kamas-gallery-grid img').forEach(function (photo) {
+        photo.addEventListener('click', function () {
+          viewerImage.src = photo.src;
+          viewer.style.display = 'flex';
+        });
+      });
+
+      viewer.addEventListener('click', function (event) {
+        if (event.target === viewer) {
+          viewer.style.display = 'none';
+          viewerImage.src = '';
+        }
+      });
+    })();
+  </script>
 </section>
 
 <section id="projects">
